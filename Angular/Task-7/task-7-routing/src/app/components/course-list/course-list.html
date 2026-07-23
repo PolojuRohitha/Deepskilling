@@ -1,0 +1,13 @@
+<h2>Courses</h2>
+
+@for(course of courses; track course.id){
+
+<div
+(click)="viewCourse(course.id)"
+style="cursor:pointer">
+
+{{course.name}}
+
+</div>
+
+}

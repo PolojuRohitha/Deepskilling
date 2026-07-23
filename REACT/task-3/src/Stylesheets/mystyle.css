@@ -1,0 +1,15 @@
+.score-card {
+  width: 320px;
+  margin: 30px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  text-align: left;
+  background-color: #ffffff;
+}
+
+.score-card h2 {
+  text-align: center;
+  color: #2c3e50;
+}

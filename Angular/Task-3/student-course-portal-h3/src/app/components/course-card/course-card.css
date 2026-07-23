@@ -1,0 +1,11 @@
+.card--enrolled {
+  background-color: lightgreen;
+}
+
+.card--full {
+  font-weight: bold;
+}
+
+.expanded {
+  min-height: 200px;
+}

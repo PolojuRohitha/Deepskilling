@@ -1,0 +1,8 @@
+<h2>Available Courses</h2>
+
+@for (c of courses; track c.name) {
+
+  <app-course-card [course]="c">
+  </app-course-card>
+
+}

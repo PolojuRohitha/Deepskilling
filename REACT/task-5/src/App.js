@@ -1,0 +1,16 @@
+import React from 'react';
+import CohortDetails from './CohortDetails';
+import CohortData from './Cohort';
+
+function App() {
+  return (
+    <div style={{ textAlign: 'center', marginTop: '30px' }}>
+      <h1>MRECW - Cohort Dashboard</h1>
+      {CohortData.map((cohort) => (
+        <CohortDetails key={cohort.id} cohort={cohort} />
+      ))}
+    </div>
+  );
+}
+
+export default App;
